@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #dbeafe, #93c5fd); /* soft blue gradient */
+      font-family: Arial, sans-serif;
+    }
+    .login-card {
+      background: white;
+      max-width: 360px;
+      width: 100%;
+      padding: 2rem;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .login-card h2 {
+      margin-bottom: 1.5rem;
+      color: #1e3a8a;
+    }
+    .login-card input {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      outline: none;
+    }
+    .login-card input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+    }
+    .login-card button {
+      width: 100%;
+      padding: 0.75rem;
+      font-size: 1rem;
+      color: white;
+      background: #2563eb;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .login-card button:hover {
+      background: #1e40af;
+    }
+    .login-card p {
+      font-size: 0.875rem;
+      color: #444;
+      margin-top: 1rem;
+    }
+    .login-card a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .login-card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <h2>Login</h2>
+    <form action="/user/login" method="POST">
+      <input type="text" name="username" placeholder="Username" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+    <p>
+      Don't have an account?
+      <a href="/user/register">Register</a>
+    </p>
+  </div>
+</body>
+</html>
